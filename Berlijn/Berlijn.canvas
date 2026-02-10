@@ -1,0 +1,17 @@
+{
+	"nodes":[
+		{"id":"5b14fd39ec8d2adb","x":-5280,"y":-2414,"width":4480,"height":4174,"type":"group","label":"Dag 1 - 2 februari"},
+		{"id":"2b11ef5f5dc44fbe","x":-5151,"y":2240,"width":4829,"height":3865,"type":"group","label":"Dag 4 - 5 februari 2026"},
+		{"id":"567b5de860ab45d3","x":4640,"y":-2414,"width":4937,"height":3649,"type":"group","label":"Dag 3 - 4 februari 2026"},
+		{"id":"addffcb8948f96a6","x":-441,"y":-2414,"width":4601,"height":3854,"type":"group","label":"Dag 2 - 3 februari 2026"},
+		{"id":"6667fd6daa341331","x":179,"y":2240,"width":4461,"height":3865,"type":"group","label":"Dag 5 - 6 januari 2026"},
+		{"id":"2cf80119f21564ef","x":-3040,"y":2560,"width":1382,"height":2679,"type":"group","label":"Natuurkunde museum"},
+		{"id":"416ad371d69d1b86","x":2010,"y":-1920,"width":1830,"height":1863,"type":"group","label":"Winkelen"},
+		{"id":"9e2e26643f6740c9","x":7109,"y":-1920,"width":1537,"height":1940,"type":"group","label":"Dierentuin"},
+		{"id":"eb0e26bee4fc1546","x":-4960,"y":2560,"width":1545,"height":1893,"type":"group","label":"Modern museum"},
+		{"id":"bb96df455a12dbfe","x":-322,"y":-1736,"width":1802,"height":1616,"type":"group","label":"Computerspielen museum"},
+		{"id":"29f52482deb78238","x":4960,"y":-1920,"width":1510,"height":1863,"type":"group","label":"Stad wandelen"},
+		{"id":"296a9570c2ee27f5","x":424,"y":-921,"width":400,"height":42,"type":"file","file":"Project imagine/Berlijn/Computerspielen museum/Arcade.m4a"}
+	],
+	"edges":[]
+}
